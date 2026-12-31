@@ -1,3 +1,7 @@
+<!-- portal:top:start -->
+<p align="center"><sub>The top place in this README is free. <a href="https://donate.thedannicraft.de/top/flagsvg">Put your logo here</a></sub></p>
+<!-- portal:top:end -->
+
 <h1 align="center" id="title">FlagSVG</h1>
 
 ![flagsvg](https://socialify.git.ci/TheDanniCraft/flagsvg/image?forks=1&issues=1&language=1&logo=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F66677362&name=1&owner=1&pattern=Solid&pulls=1&stargazers=1&theme=Auto)
@@ -35,6 +39,12 @@ To use FlagSVG, you can directly embed flag SVGs into your project. Here’s how
     <source media="(prefers-color-scheme: light)" srcset="./output/flagPreviewLight.png" />
     <img src="./output/flagPreviewDark.png" />
 </picture>
+
+## 💛 Sponsors
+
+<!-- portal:sponsors:start -->
+<p align="center"><sub>There is room for your logo. <a href="https://donate.thedannicraft.de/#sponsors">Become a sponsor</a></sub></p>
+<!-- portal:sponsors:end -->
 
 ## 📜 License
 
