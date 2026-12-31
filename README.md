@@ -43,7 +43,7 @@ To use FlagSVG, you can directly embed flag SVGs into your project. Here’s how
 ## 💛 Sponsors
 
 <!-- portal:sponsors:start -->
-<p align="center"><sub>There is room for your logo. <a href="https://donate.thedannicraft.de/#sponsors">Become a sponsor</a></sub></p>
+<p align="center"><sub>No sponsors yet. <a href="https://donate.thedannicraft.de/#sponsors">Be the first one</a></sub></p>
 <!-- portal:sponsors:end -->
 
 ## 📜 License
